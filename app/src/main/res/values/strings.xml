@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ربيعة بن كعب</string>
+    <string name="app_subtitle">لإدارة حلقات تحفيظ القرآن الكريم</string>
+    <string name="cd_app_logo">شعار تطبيق ربيعة بن كعب</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_more_options">المزيد من الخيارات</string>
+    <string name="cd_toggle_theme">تبديل المظهر</string>
+    <string name="cd_toggle_language">تبديل اللغة</string>
+    <string name="cd_sync_status">حالة المزامنة المحلية</string>
+</resources>

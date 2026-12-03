@@ -1,0 +1,140 @@
+package com.example.data.quran
+
+import com.example.data.model.SurahInfo
+
+object QuranMetadata {
+    val surahs: List<SurahInfo> = listOf(
+        SurahInfo(1, "الفَاتِحَة", "الفاتحة", "Al-Fatihah", 1, 7),
+        SurahInfo(2, "البَقَرَة", "البقرة", "Al-Baqarah", 2, 286),
+        SurahInfo(3, "آل عِمْرَان", "آل عمران", "Aal-E-Imran", 50, 200),
+        SurahInfo(4, "النِّسَاء", "النساء", "An-Nisa", 77, 176),
+        SurahInfo(5, "المَائِدَة", "المائدة", "Al-Ma'idah", 106, 120),
+        SurahInfo(6, "الأَنْعَام", "الأنعام", "Al-An'am", 128, 165),
+        SurahInfo(7, "الأَعْرَاف", "الأعراف", "Al-A'raf", 151, 206),
+        SurahInfo(8, "الأَنْفَال", "الأنفال", "Al-Anfal", 177, 75),
+        SurahInfo(9, "التَّوْبَة", "التوبة", "At-Tawbah", 187, 129),
+        SurahInfo(10, "يُونُس", "يونس", "Yunus", 208, 109),
+        SurahInfo(11, "هُود", "هود", "Hud", 221, 123),
+        SurahInfo(12, "يُوسُف", "يوسف", "Yusuf", 235, 111),
+        SurahInfo(13, "الرَّعْد", "الرعد", "Ar-Ra'd", 249, 43),
+        SurahInfo(14, "إِبْرَاهِيم", "إبراهيم", "Ibrahim", 255, 52),
+        SurahInfo(15, "الحِجْر", "الحجر", "Al-Hijr", 262, 99),
+        SurahInfo(16, "النَّحْل", "النحل", "An-Nahl", 267, 128),
+        SurahInfo(17, "الإِسْرَاء", "الإسراء", "Al-Isra", 282, 111),
+        SurahInfo(18, "الكَهْف", "الكهف", "Al-Kahf", 293, 110),
+        SurahInfo(19, "مَرْيَم", "مريم", "Maryam", 305, 98),
+        SurahInfo(20, "طَه", "طه", "Taha", 312, 135),
+        SurahInfo(21, "الأَنْبِيَاء", "الأنبياء", "Al-Anbiya", 322, 112),
+        SurahInfo(22, "الحَجّ", "الحج", "Al-Hajj", 332, 78),
+        SurahInfo(23, "المُؤْمِنُون", "المؤمنون", "Al-Mu'minun", 342, 118),
+        SurahInfo(24, "النُّور", "النور", "An-Nur", 350, 64),
+        SurahInfo(25, "الفُرْقَان", "الفرقان", "Al-Furqan", 359, 77),
+        SurahInfo(26, "الشُّعَرَاء", "الشعراء", "Ash-Shu'ara", 367, 227),
+        SurahInfo(27, "النَّمْل", "النمل", "An-Naml", 377, 93),
+        SurahInfo(28, "القَصَص", "القصص", "Al-Qasas", 385, 88),
+        SurahInfo(29, "العَنْكَبُوت", "العنكبوت", "Al-Ankabut", 396, 69),
+        SurahInfo(30, "الرُّوم", "الروم", "Ar-Rum", 404, 60),
+        SurahInfo(31, "لُقْمَان", "لقمان", "Luqman", 411, 34),
+        SurahInfo(32, "السَّجْدَة", "السجدة", "As-Sajdah", 415, 30),
+        SurahInfo(33, "الأَحْزَاب", "الأحزاب", "Al-Ahzab", 418, 73),
+        SurahInfo(34, "سَبَإٍ", "سبأ", "Saba", 428, 54),
+        SurahInfo(35, "فَاطِر", "فاطر", "Fatir", 434, 45),
+        SurahInfo(36, "يس", "يس", "Ya-Sin", 440, 83),
+        SurahInfo(37, "الصَّافَّات", "الصافات", "As-Saffat", 446, 182),
+        SurahInfo(38, "ص", "ص", "Sad", 453, 88),
+        SurahInfo(39, "الزُّمَر", "الزمر", "Az-Zumar", 458, 75),
+        SurahInfo(40, "غَافِر", "غافر", "Ghafir", 467, 85),
+        SurahInfo(41, "فُصِّلَت", "فصلت", "Fussilat", 477, 54),
+        SurahInfo(42, "الشُّورَى", "الشورى", "Ash-Shura", 483, 53),
+        SurahInfo(43, "الزُّخْرُف", "الزخرف", "Az-Zukhruf", 489, 89),
+        SurahInfo(44, "الدُّخَان", "الدخان", "Ad-Dukhan", 496, 59),
+        SurahInfo(45, "الجَاثِيَة", "الجاثية", "Al-Jathiyah", 499, 37),
+        SurahInfo(46, "الأَحْقَاف", "الأحقاف", "Al-Ahqaf", 502, 35),
+        SurahInfo(47, "مُحَمَّد", "محمد", "Muhammad", 507, 38),
+        SurahInfo(48, "الفَتْح", "الفتح", "Al-Fath", 511, 29),
+        SurahInfo(49, "الحُجُرَات", "الحجرات", "Al-Hujurat", 515, 18),
+        SurahInfo(50, "ق", "ق", "Qaf", 518, 45),
+        SurahInfo(51, "الذَّارِيَات", "الذاريات", "Adh-Dhariyat", 520, 60),
+        SurahInfo(52, "الطُّور", "الطور", "At-Tur", 523, 49),
+        SurahInfo(53, "النَّجْم", "النجم", "An-Najm", 526, 62),
+        SurahInfo(54, "القَمَر", "القمر", "Al-Qamar", 528, 55),
+        SurahInfo(55, "الرَّحْمَن", "الرحمن", "Ar-Rahman", 531, 78),
+        SurahInfo(56, "الوَاقِعَة", "الواقعة", "Al-Waqi'ah", 534, 96),
+        SurahInfo(57, "الحَدِيد", "الحديد", "Al-Hadid", 537, 29),
+        SurahInfo(58, "المُجَادِلَة", "المجادلة", "Al-Mujadilah", 542, 22),
+        SurahInfo(59, "الحَشْر", "الحشر", "Al-Hashr", 545, 24),
+        SurahInfo(60, "المُمْتَحِنَة", "الممتحنة", "Al-Mumtahanah", 549, 13),
+        SurahInfo(61, "الصَّفّ", "الصف", "As-Saff", 551, 14),
+        SurahInfo(62, "الجُمُعَة", "الجمعة", "Al-Jumu'ah", 553, 11),
+        SurahInfo(63, "المُنَافِقُون", "المنافقون", "Al-Munafiqun", 554, 11),
+        SurahInfo(64, "التَّغَابُن", "التغابن", "At-Taghabun", 556, 18),
+        SurahInfo(65, "الطَّلَاق", "الطلاق", "At-Talaq", 558, 12),
+        SurahInfo(66, "التَّحْرِيم", "التحريم", "At-Tahrim", 560, 12),
+        SurahInfo(67, "المُلْك", "الملك", "Al-Mulk", 562, 30),
+        SurahInfo(68, "القَلَم", "القلم", "Al-Qalam", 564, 52),
+        SurahInfo(69, "الحَاقَّة", "الحاقة", "Al-Haqqah", 566, 52),
+        SurahInfo(70, "المَعَارِج", "المعارج", "Al-Ma'arij", 568, 44),
+        SurahInfo(71, "نُوح", "نوح", "Nuh", 570, 28),
+        SurahInfo(72, "الجِنّ", "الجن", "Al-Jinn", 572, 28),
+        SurahInfo(73, "المُزَّمِّل", "المزمل", "Al-Muzzammil", 574, 20),
+        SurahInfo(74, "المُدَّثِّر", "المدثر", "Al-Muddaththir", 575, 56),
+        SurahInfo(75, "القِيَامَة", "القيامة", "Al-Qiyamah", 577, 40),
+        SurahInfo(76, "الإِنْسَان", "الإنسان", "Al-Insan", 578, 31),
+        SurahInfo(77, "المُرْسَلَات", "المرسلات", "Al-Mursalat", 580, 50),
+        SurahInfo(78, "النَّبَأ", "النبأ", "An-Naba", 582, 40),
+        SurahInfo(79, "النَّازِعَات", "النازعات", "An-Nazi'at", 583, 46),
+        SurahInfo(80, "عَبَسَ", "عبس", "Abasa", 585, 42),
+        SurahInfo(81, "التَّكْوِير", "التكوير", "At-Takwir", 586, 29),
+        SurahInfo(82, "الإِنْفِطَار", "الانفطار", "Al-Infitar", 587, 19),
+        SurahInfo(83, "المُطَفِّفِين", "المطففين", "Al-Mutaffifin", 587, 36),
+        SurahInfo(84, "الإِنْشِقَاق", "الانشقاق", "Al-Inshiqaq", 589, 25),
+        SurahInfo(85, "البُرُوج", "البروج", "Al-Buruj", 590, 22),
+        SurahInfo(86, "الطَّارِق", "الطارق", "At-Tariq", 591, 17),
+        SurahInfo(87, "الأَعْلَى", "الأعلى", "Al-A'la", 591, 19),
+        SurahInfo(88, "الغَاشِيَة", "الغاشية", "Al-Ghashiyah", 592, 26),
+        SurahInfo(89, "الفَجْر", "الفجر", "Al-Fajr", 593, 30),
+        SurahInfo(90, "البَلَد", "البلد", "Al-Balad", 594, 20),
+        SurahInfo(91, "الشَّمْس", "الشمس", "Ash-Shams", 595, 15),
+        SurahInfo(92, "اللَّيْل", "الليل", "Al-Layl", 595, 21),
+        SurahInfo(93, "الضُّحَى", "الضحى", "Ad-Duha", 596, 11),
+        SurahInfo(94, "الشَّرْح", "الشرح", "Ash-Sharh", 596, 8),
+        SurahInfo(95, "التِّين", "التين", "At-Tin", 597, 8),
+        SurahInfo(96, "العَلَق", "العلق", "Al-Alaq", 597, 19),
+        SurahInfo(97, "القَدْر", "القدر", "Al-Qadr", 598, 5),
+        SurahInfo(98, "البَيِّنَة", "البينة", "Al-Bayyinah", 598, 8),
+        SurahInfo(99, "الزَّلْزَلَة", "الزلزلة", "Az-Zalzalah", 599, 8),
+        SurahInfo(100, "العَادِيَات", "العاديات", "Al-Adiyat", 599, 11),
+        SurahInfo(101, "القَارِعَة", "القارعة", "Al-Qari'ah", 600, 11),
+        SurahInfo(102, "التَّكَاثُر", "التكاثر", "At-Takathur", 600, 8),
+        SurahInfo(103, "العَصْر", "العصر", "Al-Asr", 601, 3),
+        SurahInfo(104, "الهُمَزَة", "الهمزة", "Al-Humazah", 601, 9),
+        SurahInfo(105, "الفِيل", "الفيل", "Al-Fil", 601, 5),
+        SurahInfo(106, "قُرَيْش", "قريش", "Quraysh", 602, 4),
+        SurahInfo(107, "المَاعُون", "الماعون", "Al-Ma'un", 602, 7),
+        SurahInfo(108, "الكَوْثَر", "الكوثر", "Al-Kawthar", 602, 3),
+        SurahInfo(109, "الكَافِرُون", "الكافرون", "Al-Kafirun", 603, 6),
+        SurahInfo(110, "النَّصْر", "النصر", "An-Nasr", 603, 3),
+        SurahInfo(111, "المَسَد", "المسد", "Al-Masad", 603, 5),
+        SurahInfo(112, "الإِخْلَاص", "الإخلاص", "Al-Ikhlas", 604, 4),
+        SurahInfo(113, "الفَلَق", "الفلق", "Al-Falaq", 604, 5),
+        SurahInfo(114, "النَّاس", "الناس", "An-Nas", 604, 6)
+    )
+
+    private val byNumber = surahs.associateBy { it.number }
+
+    fun surahByNumber(number: Int): SurahInfo = byNumber[number] ?: surahs.first()
+
+    fun surahForPage(pageNumber: Int): SurahInfo {
+        val clamped = pageNumber.coerceIn(1, 604)
+        return surahs.lastOrNull { it.startPage <= clamped } ?: surahs.first()
+    }
+
+    fun toArabicIndicDigits(value: Int): String {
+        val map = charArrayOf('٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩')
+        return value.toString().map { ch ->
+            if (ch in '0'..'9') map[ch - '0'] else ch
+        }.joinToString("")
+    }
+
+    fun decoratedAyahNumber(ayahNumber: Int): String = "﴿${toArabicIndicDigits(ayahNumber)}﴾"
+}

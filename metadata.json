@@ -1,0 +1,6 @@
+{
+  "name": "ربيعة بن كعب",
+  "description": "تطبيق متكامل لإدارة حلقات تحفيظ القرآن الكريم والمدارس القرآنية مع مصحف تفاعلي للتسميع والتحضير وتحليلات الأداء",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
